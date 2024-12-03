@@ -7,6 +7,7 @@ This SOP aims to outline the procedures and guidelines for the Marketing Departm
 This SOP applies to all employees within the Marketing Department and covers all marketing activities, including campaign development, digital marketing, content creation, market research, and performance tracking.
 
 ## **Objectives**:  
+
 \- Increase brand awareness and market share  
 \- Generate leads and drive sales growth  
 \- Enhance customer engagement and satisfaction  
