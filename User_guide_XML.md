@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<userGuide>
+<?xml-stylesheet type="text/xsl" href="style.xsl"?>
+
+<UserGuide>
     <title>Getting Started with SuperApp</title>
 
     <section id="introduction">
