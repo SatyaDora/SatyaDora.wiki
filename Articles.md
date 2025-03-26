@@ -46,11 +46,11 @@ Click "Create an External Client App".
 
 Fill in the following:
 
-App Name: Choose a descriptive name (e.g., MuleSFDCIntegration).
+_App Name:_ Choose a descriptive name (e.g., MuleSFDCIntegration).
 
-API Name: Auto-populated.
+_API Name:_ Auto-populated.
 
-Contact Email: Enter your email.
+_Contact Email:_ Enter your email.
 
 Click Create.
 
@@ -69,6 +69,7 @@ Check the box for Enable OAuth Settings.
 Add the Callback URL, which Salesforce will redirect to after authentication.
 
 For local testing, use ``http://localhost:8081/callback``. For production, add your MuleSoft app's callback URL.
+
 ![image](https://github.com/user-attachments/assets/066e923d-5d6a-4933-96d3-6d40cd23376e)
 
 
@@ -83,11 +84,12 @@ Perform requests at any time (refresh_token, offline_access)
 Full access (for initial testing)
 
 Click Save.
+
 **1.7: Go to Policies Tab for OAuth Policies**
 
 Permitted Users: Admin-approved users are pre-authorized
 
-OAuth Start URL: https://[your-salesforce-domain].my.salesforce.com/services/oauth2/authorize
+OAuth Start URL:``https://[your-salesforce-domain].my.salesforce.com/services/oauth2/authorize``
 
 Select Profiles: System Administrator
 
