@@ -1,4 +1,4 @@
-# How to Securely Integrate MuleSoft with Salesforce Using OAuth 2.0
+# Safeguard Your Salesforce-MuleSoft Integration: A Step-by-Step OAuth 2.0 Guide
 
 ## Introduction
 
@@ -197,6 +197,7 @@ Use the following payload:
   "BillingCountry": "USA"
 }
 ``
+
 **5.3: Add an HTTP Listener**
 
 Add an HTTP Listener to trigger the flow.
