@@ -69,6 +69,8 @@ Check the box for Enable OAuth Settings.
 Add the Callback URL, which Salesforce will redirect to after authentication.
 
 For local testing, use ``http://localhost:8081/callback``. For production, add your MuleSoft app's callback URL.
+![image](https://github.com/user-attachments/assets/066e923d-5d6a-4933-96d3-6d40cd23376e)
+
 
 **1.6: Add OAuth Scopes**
 
@@ -81,8 +83,15 @@ Perform requests at any time (refresh_token, offline_access)
 Full access (for initial testing)
 
 Click Save.
+**1.7: Go to Policies Tab for OAuth Policies**
 
-**1.7: Get Consumer Credentials**
+Permitted Users: Admin-approved users are pre-authorized
+
+OAuth Start URL: https://[your-salesforce-domain].my.salesforce.com/services/oauth2/authorize
+
+Select Profiles: System Administrator
+
+**1.8: Get Consumer Credentials**
 
 Go to Manage Consumer Details.
 
@@ -93,6 +102,12 @@ Consumer Key
 Consumer Secret
 
 You’ll use these credentials in MuleSoft.
+
+**1.9: App Authorization**
+
+Refresh Token Policy: Expire refresh token after specific time.
+![image](https://github.com/user-attachments/assets/22809300-4738-4fc7-b7fb-61d5094403c9)
+
 
 ### Step 2: Set Up the OAuth 2.0 Connection in MuleSoft
 
@@ -131,6 +146,8 @@ Client Secret: Paste the Consumer Secret.
 Callback URL: Use the same Callback URL configured in Salesforce.
 
 Scopes: Use the same OAuth scopes selected in Salesforce.
+![image](https://github.com/user-attachments/assets/b83d3789-a258-48db-b892-440ae329e3b4)
+
 
 ### Step 3: OAuth 2.0 Authorization Flow
 
@@ -188,7 +205,7 @@ Set the Path to /create.
 
 Deploy your Mule application.
 
-Use Postman or your browser to access:http://localhost:8081/create
+Use Postman or your browser to access:``http://localhost:8081/create``
 
 Verify that the new account is created in Salesforce.
 
