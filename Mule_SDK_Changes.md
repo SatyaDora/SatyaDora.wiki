@@ -1,4 +1,4 @@
-# Mule Runtime Upgrade \+ JDK Upgrade
+# Upgrading Mule Runtime to 4.9 with JDK 17: A Step-by-Step Guide
 
 Starting MuleSoft runtime version 4.9, MuleSoft has stopped supporting JDK 1.8 for all its newer runtimes. This makes it imperative to upgrade the older versions of all MuleSoft codes to be made JDK17 compliant to ensure the currency of the runtime versions.  Having said that, some apis built on older versions of runtime i.e. 4.4.0 and older might need significant changes in the code, the APIs built on newer version are less susceptible to major code overhaul. 
 
