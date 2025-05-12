@@ -42,9 +42,12 @@ Once added, select it as the default JRE for Studio.
 
 Ensure Java 17 is Set as Default: 
 
-![][image1]
+![image](https://github.com/user-attachments/assets/3d9e78ba-d87f-450e-91dc-388288c0a879)
+
 
 Make sure that JDK 17 is also selected as the active JDK in Preferences → Java → Compiler. Set the Java Compiler Compliance Level to 17\.
+
+![image](https://github.com/user-attachments/assets/3eb929e5-703b-4dd8-9d33-2b35f4307702)
 
 Step-3
 
@@ -61,43 +64,53 @@ Step-4:
 1. Take the latest branch  
 2. Create a new branch out of it as \--\>   runtime-4.9-upgrade
 
-![][image2]
+![image](https://github.com/user-attachments/assets/cb4871cd-63a7-465d-bfa5-657b77d513a3)
 
-\#\#\# Step 5: Clone the Branch Locally Step-6:
+\#\#\# Step 5: Clone the Branch Locally 
+
+![image](https://github.com/user-attachments/assets/53290828-8638-40f1-9b65-e78b3efe3af2)
+
+Step-6:
 
 1.Once you import the project, select the upgrade option and upgrade. 
 
 2.After the auto upgrade, open the POM.xml and check the runtime version and mule.maven.plugin.version. If they do not match the following screenshot, make changes manually.
 
-3\.muleartifact.json
+![image](https://github.com/user-attachments/assets/d070607c-ce82-46cf-9748-ee01b5faaf8b)
 
-4\. Next, right click on the project and traverse to manage dependencies à manage modules. 
+3\. Next, right click on the project and traverse to manage dependencies à manage modules. 
 
-5.Upgrade all the modules that show up in the list.   
+![image](https://github.com/user-attachments/assets/573f9f92-43e7-4c6a-8d96-e4871dfb3067)
+
+4\.Upgrade all the modules that show up in the list.
+  
 ***NOTE: Please be very careful with any custom connector. Like Amazon connectors. Before you upgrade, please compare the existing operations with the operations in the upgraded version. Some operations may change without prior notice and thus break the code.***  
-![][image3]
 
-6.Run the code on Studio  
-7.Ensure the code startup happens **WITHOUT any errors**.
+![image](https://github.com/user-attachments/assets/b8ff3be0-e603-4a9d-8077-2e7191f88cb8)
 
-8.The code is ready to be checked in and deployed through the pipeline.  
-9.Before checking In, please validate the changes make sure no logic code is going to change
-10.Commit the changes to the feature branch created. Check the GitLab to ensure changes reflect
+5\.Run the code on Studio  
+6\.Ensure the code startup happens **WITHOUT any errors**.
+
+![image](https://github.com/user-attachments/assets/bc1875a8-a5cc-43ed-83f8-4e5a7eae1ce4)
+
+7\.The code is ready to be checked in and deployed through the pipeline.  
+8\.Before checking In, please validate the changes make sure no logic code is going to change
+9\.Commit the changes to the feature branch created. Check the GitLab to ensure changes reflect
+![image](https://github.com/user-attachments/assets/33075f13-5685-4ca6-8fa5-96e601597a39)
 
 Step7:
+1\.Create a merge request with the DEVELOP branch. Validate the merge changes.
+![image](https://github.com/user-attachments/assets/571f7b45-85f8-4b0a-b2d2-7cf6caa83fba)
+2\.Merge. This will merge the branch and trigger the pipeline.
+![image](https://github.com/user-attachments/assets/bc2315f6-a4e8-49c4-9b34-8002b601ff53)
 
-1.Create a merge request with the DEVELOP branch. Validate the merge changes.
-
-2.Merge. This will merge the branch and trigger the pipeline
-
-3. Once deployment completes, check the Anypoint Platform Logs. Ensure there are no startup errors.   
-     
-     
+3\.Once deployment completes, check the Anypoint Platform Logs. Ensure there are no startup errors.   
+![image](https://github.com/user-attachments/assets/4686d948-d662-445e-839e-7049c0e46e7e)
+![image](https://github.com/user-attachments/assets/469f9620-b929-45c9-bb89-65196a5655ff)
      
 After saving and applying in the runtime manager while redeploying, we have to upgrade the security policy in Anypoint Manager as shown below:
-
      
-   Then it successfully deployed with 4.9 version In cloud
+Then it successfully deployed with 4.9 version In cloud
 
 ### **Recommended Actions for Java 17 Compatibility:**
 
@@ -109,7 +122,7 @@ After saving and applying in the runtime manager while redeploying, we have to u
 **Mule Lookup function** won't work with Java 17 if certain dependencies are outdated or incompatible with newer versions of Java  
 **Solution:** need to use flow references
 
-![][image4]
+![image](https://github.com/user-attachments/assets/791ad9f4-53e7-4507-b618-07562cdeb91e)
 
 ### **Summary of Key Benefits:**
 
