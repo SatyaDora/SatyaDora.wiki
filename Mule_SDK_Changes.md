@@ -108,8 +108,8 @@ They can change inbuilt JDK. To check from the windows/Linux command line run %J
 
 3\.Once deployment completes, check the Anypoint Platform Logs. Ensure there are no startup errors.   
 
-![image](https://github.com/user-attachments/assets/4686d948-d662-445e-839e-7049c0e46e7e)
-![image](https://github.com/user-attachments/assets/469f9620-b929-45c9-bb89-65196a5655ff)
+![image](https://github.com/user-attachments/assets/f55b0bed-532a-460d-9009-b2b75ea0bf84)
+
      
 After saving and applying in the runtime manager while redeploying, we have to upgrade the security policy in Anypoint Manager as shown below:     
 Then it successfully deployed with version 4.9 in the cloud.
