@@ -2,7 +2,7 @@
 
 Starting MuleSoft runtime version 4.9, MuleSoft has stopped supporting JDK 1.8 for all its newer runtimes. This makes it imperative to upgrade the older versions of all MuleSoft codes to be made JDK17 compliant to ensure the currency of the runtime versions.  Having said that, some apis built on older versions of runtime i.e. 4.4.0 and older might need significant changes in the code, the APIs built on newer version are less susceptible to major code overhaul. 
 
-Step 1: Upgrade Anypoint Studio to Version 7.21
+**Step 1**: Upgrade Anypoint Studio to Version 7.21
 
 \=\> Check for Studio Version: 
 
@@ -26,7 +26,7 @@ Once downloaded, follow the installation instructions for your operating system.
 
 After installation, go to Help → About Anypoint Studio to verify that you're using version 7.21
 
-Step-2:
+**Step-2**:
 
 Configure Anypoint Studio to Use JDK 17
 
@@ -49,7 +49,7 @@ Make sure that JDK 17 is also selected as the active JDK in Preferences → Java
 
 ![image](https://github.com/user-attachments/assets/3eb929e5-703b-4dd8-9d33-2b35f4307702)
 
-Step-3
+**Step-3**:
 
 Identifying JDK 17 changes and Runtime 4.9
 
@@ -57,24 +57,24 @@ Point the Studio Maven to Maven 3.8 on local.
 
 They can change inbuilt JDK. To check from the windows/Linux command line run %JAVA\_HOME%. This will give the current configured JDK version
 
-Step-4:
+**Step-4**:
 
 ## Steps To Upgrade:
 
-1. Take the latest branch  
-2. Create a new branch out of it as \--\>   runtime-4.9-upgrade
+1\. Take the latest branch  
+2\. Create a new branch out of it as \--\>   runtime-4.9-upgrade
 
 ![image](https://github.com/user-attachments/assets/cb4871cd-63a7-465d-bfa5-657b77d513a3)
 
-\#\#\# Step 5: Clone the Branch Locally 
+**Step-5**: Clone the Branch Locally 
 
 ![image](https://github.com/user-attachments/assets/53290828-8638-40f1-9b65-e78b3efe3af2)
 
-Step-6:
+**Step-6**:
 
-1.Once you import the project, select the upgrade option and upgrade. 
+1\. Once you import the project, select the upgrade option and upgrade. 
 
-2.After the auto upgrade, open the POM.xml and check the runtime version and mule.maven.plugin.version. If they do not match the following screenshot, make changes manually.
+2\. After the auto upgrade, open the POM.xml and check the runtime version and mule.maven.plugin.version. If they do not match the following screenshot, make changes manually.
 
 ![image](https://github.com/user-attachments/assets/d070607c-ce82-46cf-9748-ee01b5faaf8b)
 
@@ -98,26 +98,28 @@ Step-6:
 9\.Commit the changes to the feature branch created. Check the GitLab to ensure changes reflect
 ![image](https://github.com/user-attachments/assets/33075f13-5685-4ca6-8fa5-96e601597a39)
 
-Step7:
+**Step-7**:
 1\.Create a merge request with the DEVELOP branch. Validate the merge changes.
+
 ![image](https://github.com/user-attachments/assets/571f7b45-85f8-4b0a-b2d2-7cf6caa83fba)
 2\.Merge. This will merge the branch and trigger the pipeline.
+
 ![image](https://github.com/user-attachments/assets/bc2315f6-a4e8-49c4-9b34-8002b601ff53)
 
 3\.Once deployment completes, check the Anypoint Platform Logs. Ensure there are no startup errors.   
+
 ![image](https://github.com/user-attachments/assets/4686d948-d662-445e-839e-7049c0e46e7e)
 ![image](https://github.com/user-attachments/assets/469f9620-b929-45c9-bb89-65196a5655ff)
      
-After saving and applying in the runtime manager while redeploying, we have to upgrade the security policy in Anypoint Manager as shown below:
-     
-Then it successfully deployed with 4.9 version In cloud
+After saving and applying in the runtime manager while redeploying, we have to upgrade the security policy in Anypoint Manager as shown below:     
+Then it successfully deployed with version 4.9 in the cloud.
 
 ### **Recommended Actions for Java 17 Compatibility:**
 
-1. **Upgrade Connectors**: Ensure all connectors are updated to the latest versions. If you're using connectors like Lookup, Salesforce, or Database connectors, check for Java 17 compatibility.  
-2. **Test Thoroughly**: After upgrading to Java 17, thoroughly test your application to ensure all connectors function as expected.  
-3. **Review Anypoint Studio Logs**: If a connector has issues, Anypoint Studio's logs often give clues as to which part of the connector or its dependencies is causing the problem.  
-4. **Use the Latest Mule Runtime: To ensure better compatibility with Java 17, ensure you are using Mule Runtime 4.4.x or later**.
+1\. **Upgrade Connectors**: Ensure all connectors are updated to the latest versions. If you're using connectors like Lookup, Salesforce, or Database connectors, check for Java 17 compatibility.  
+2\. **Test Thoroughly**: After upgrading to Java 17, thoroughly test your application to ensure all connectors function as expected.  
+3\. **Review Anypoint Studio Logs**: If a connector has issues, Anypoint Studio's logs often give clues as to which part of the connector or its dependencies is causing the problem.  
+4\. **Use the Latest Mule Runtime: To ensure better compatibility with Java 17, ensure you are using Mule Runtime 4.4.x or later**.
 
 **Mule Lookup function** won't work with Java 17 if certain dependencies are outdated or incompatible with newer versions of Java  
 **Solution:** need to use flow references
