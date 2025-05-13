@@ -113,17 +113,19 @@ The built-in JDK can be changed if needed. To verify the currently configured JD
 After saving and applying in the runtime manager while redeploying, we have to upgrade the security policy in Anypoint Manager as shown below:     
 Then it successfully deployed with version 4.9 in the cloud.
 
+**Note*: When working with Java 17 in MuleSoft, you may encounter issues with the lookup function, particularly if your project includes outdated or incompatible dependencies. These dependencies may not align with changes introduced in newer Java versions, causing the lookup function to fail at runtime.
+
+Solution:
+Instead of relying on the lookup function, it's recommended to use Flow References (<flow-ref>) for invoking flows. Flow references are more stable and compatible across Java versions and provide better clarity and maintainability within your Mule applications.
+
+![image](https://github.com/user-attachments/assets/791ad9f4-53e7-4507-b618-07562cdeb91e)
+
 ### **Recommended Actions for Java 17 Compatibility:**
 
 1\. **Upgrade Connectors**: Ensure all connectors are updated to the latest versions. If you're using connectors like Lookup, Salesforce, or Database connectors, check for Java 17 compatibility.  
 2\. **Test Thoroughly**: After upgrading to Java 17, thoroughly test your application to ensure all connectors function as expected.  
 3\. **Review Anypoint Studio Logs**: If a connector has issues, Anypoint Studio's logs often give clues as to which part of the connector or its dependencies is causing the problem.  
 4\. **Use the Latest Mule Runtime: To ensure better compatibility with Java 17, ensure you are using Mule Runtime 4.4.x or later**.
-
-**Mule Lookup function** won't work with Java 17 if certain dependencies are outdated or incompatible with newer versions of Java  
-**Solution:** need to use flow references
-
-![image](https://github.com/user-attachments/assets/791ad9f4-53e7-4507-b618-07562cdeb91e)
 
 ### **Summary of Key Benefits:**
 
