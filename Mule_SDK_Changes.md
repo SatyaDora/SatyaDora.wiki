@@ -24,23 +24,23 @@ After installation, go to Help → About Anypoint Studio to verify that you're u
 
 **Step-2**:
 
-1/. Configure Anypoint Studio to Use JDK 17
+1\. Configure Anypoint Studio to Use JDK 17
 
-2/. Update Studio's JDK Setting 
+2\. Update Studio's JDK Setting 
 
-3/. Go to Window → Preferences → Java → Installed JREs.
+3\. Go to Window → Preferences → Java → Installed JREs.
 
-4/. Click Add → Standard VM → Next.
+4\. Click Add → Standard VM → Next.
 
-5/. Browse to the location of your JDK 17 installation and select the JDK directory.
+5\. Browse to the location of your JDK 17 installation and select the JDK directory.
 
-6/. Once added, select it as the default JRE for Studio.
+6\. Once added, select it as the default JRE for Studio.
 
 7\. Ensure Java 17 is Set as the Default: 
 
 ![image](https://github.com/user-attachments/assets/3d9e78ba-d87f-450e-91dc-388288c0a879)
 
-8/. Make sure that JDK 17 is also selected as the active JDK in Preferences → Java → Compiler. Set the Java Compiler Compliance Level to 17\.
+8\. Make sure that JDK 17 is also selected as the active JDK in Preferences → Java → Compiler. Set the Java Compiler Compliance Level to 17\.
 
 ![image](https://github.com/user-attachments/assets/3eb929e5-703b-4dd8-9d33-2b35f4307702)
 
