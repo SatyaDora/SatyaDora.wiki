@@ -48,9 +48,9 @@ After installation, go to Help → About Anypoint Studio to verify that you're u
 
 ## Identifying JDK 17 changes and Runtime 4.9
 
-Point the Studio Maven to Maven 3.8 on local.
+Update Studio's Maven configuration to point to Maven 3.8 on your local machine.
 
-They can change the built-in JDK. To check from the Windows/Linux command line, run %JAVA\_HOME%. This will give the current configured JDK version
+The built-in JDK can be changed if needed. To verify the currently configured JDK version, run %JAVA_HOME% from the Windows or Linux command line. This will display the active JDK path.
 
 **Step-4**:
 
