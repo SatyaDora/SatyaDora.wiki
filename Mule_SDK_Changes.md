@@ -1,7 +1,22 @@
 # Upgrading Mule Runtime to 4.9 with JDK 17: A Step-by-Step Guide
 
 Starting MuleSoft runtime version 4.9, MuleSoft has stopped supporting JDK 1.8 for all its newer runtimes. This makes it imperative to upgrade the older versions of all MuleSoft codes to make them JDK17 compliant to ensure the currency of the runtime versions.  Some APIs built on older versions of the runtime, i.e., 4.4.0 and older, might need significant changes in the code; the APIs built on newer versions are less susceptible to major code overhauls. 
+`<?xml version=”1.0″ encoding=”UTF-8″?>
 
+<root>
+
+<row>
+
+<userId>1</userId>
+
+<parentid>1</parentid>
+
+<title>delectus aut autem</title>
+
+<status>false</status>
+
+</row>
+`
 **Step-1**: 
 
 ## Upgrade Anypoint Studio to Version 7.21
