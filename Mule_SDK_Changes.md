@@ -1,6 +1,6 @@
 # Upgrading Mule Runtime to 4.9 with JDK 17: A Step-by-Step Guide
 
-Starting MuleSoft runtime version 4.9, MuleSoft has stopped supporting JDK 1.8 for all its newer runtimes. This makes it imperative to upgrade the older versions of all MuleSoft codes to be made JDK17 compliant to ensure the currency of the runtime versions.  Having said that, some apis built on older versions of runtime i.e. 4.4.0 and older might need significant changes in the code, the APIs built on newer version are less susceptible to major code overhaul. 
+Starting MuleSoft runtime version 4.9, MuleSoft has stopped supporting JDK 1.8 for all its newer runtimes. This makes it imperative to upgrade the older versions of all MuleSoft codes to make them JDK17 compliant to ensure the currency of the runtime versions.  Some APIs built on older versions of the runtime, i.e., 4.4.0 and older, might need significant changes in the code; the APIs built on newer versions are less susceptible to major code overhauls. 
 
 **Step-1**: Upgrade Anypoint Studio to Version 7.21
 
@@ -16,7 +16,7 @@ Open Anypoint Studio.
 
 Go to Help → About Anypoint Studio to check the current version of your studio.
 
-\=\> Download and Install Latest Version: 
+\=\> Download and Install the Latest Version: 
 
 If you are using an older version, download the latest version of Anypoint Studio 7.21 from the MuleSoft website.
 
@@ -36,11 +36,11 @@ In Anypoint Studio, go to Window → Preferences → Java → Installed JREs.
 
 Click Add → Standard VM → Next.
 
-Browse to the location of your JDK 17 installation and select the JDK directory.
+You can just browse to the location of your JDK 17 installation and select the JDK directory.
 
 Once added, select it as the default JRE for Studio.
 
-Ensure Java 17 is Set as Default: 
+Ensure Java 17 is Set as the Default: 
 
 ![image](https://github.com/user-attachments/assets/3d9e78ba-d87f-450e-91dc-388288c0a879)
 
@@ -55,7 +55,7 @@ Identifying JDK 17 changes and Runtime 4.9
 
 Point the Studio Maven to Maven 3.8 on local.
 
-They can change inbuilt JDK. To check from the windows/Linux command line run %JAVA\_HOME%. This will give the current configured JDK version
+They can change the built-in JDK. To check from the Windows/Linux command line, run %JAVA\_HOME%. This will give the current configured JDK version
 
 **Step-4**:
 
@@ -82,31 +82,33 @@ They can change inbuilt JDK. To check from the windows/Linux command line run %J
 
 ![image](https://github.com/user-attachments/assets/573f9f92-43e7-4c6a-8d96-e4871dfb3067)
 
-4\.Upgrade all the modules that show up in the list.
+4\. Upgrade all the modules that show up in the list.
   
-***NOTE: Please be very careful with any custom connector. Like Amazon connectors. Before you upgrade, please compare the existing operations with the operations in the upgraded version. Some operations may change without prior notice and thus break the code.***  
+***NOTE: Please be very careful with any custom connector, like Amazon connectors. Before you upgrade, please compare the existing operations with the operations in the upgraded version. Some operations may change without prior notice and thus break the code.***  
 
 ![image](https://github.com/user-attachments/assets/b8ff3be0-e603-4a9d-8077-2e7191f88cb8)
 
-5\.Run the code on Studio  
-6\.Ensure the code startup happens **WITHOUT any errors**.
+5\. Run the code on Studio  
+6\. Ensure the code startup happens **WITHOUT any errors**.
 
 ![image](https://github.com/user-attachments/assets/bc1875a8-a5cc-43ed-83f8-4e5a7eae1ce4)
 
-7\.The code is ready to be checked in and deployed through the pipeline.  
-8\.Before checking In, please validate the changes make sure no logic code is going to change
-9\.Commit the changes to the feature branch created. Check the GitLab to ensure changes reflect
-![image](https://github.com/user-attachments/assets/33075f13-5685-4ca6-8fa5-96e601597a39)
+7\. The code is ready to be checked in and deployed through the pipeline.  
+8\. Before checking in, please validate the changes, make sure no logic code is going to change
+9\. Commit the changes to the feature branch you created. 
+10\. Check the GitLab to ensure changes reflect
+
+![image](https://github.com/user-attachments/assets/ea1a2b51-9427-4c76-b0d4-e0a80f65576b)
 
 **Step-7**:
-1\.Create a merge request with the DEVELOP branch. Validate the merge changes.
+1\. Create a merge request with the DEVELOP branch. Validate the merge changes.
 
 ![image](https://github.com/user-attachments/assets/571f7b45-85f8-4b0a-b2d2-7cf6caa83fba)
-2\.Merge. This will merge the branch and trigger the pipeline.
+2\. Merge. This will merge the branch and trigger the pipeline.
 
 ![image](https://github.com/user-attachments/assets/bc2315f6-a4e8-49c4-9b34-8002b601ff53)
 
-3\.Once deployment completes, check the Anypoint Platform Logs. Ensure there are no startup errors.   
+3\. Once deployment is complete, check the Anypoint Platform Logs. Ensure there are no startup errors.   
 
 ![image](https://github.com/user-attachments/assets/f55b0bed-532a-460d-9009-b2b75ea0bf84)
 
