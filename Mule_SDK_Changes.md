@@ -54,7 +54,7 @@ The built-in JDK can be changed if needed. To verify the currently configured JD
 
 **Step-4**:
 
-## Steps To Upgrade:
+## Steps to Upgrade:
 
 1\. Take the latest branch  
 2\. Create a new branch out of it as \--\>   runtime-4.9-upgrade
