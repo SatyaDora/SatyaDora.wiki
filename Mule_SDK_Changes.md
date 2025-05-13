@@ -14,10 +14,6 @@ Go to Help → About Anypoint Studio to check the current version of your studio
 
 \=\> Check for Studio Version: 
 
-Open Anypoint Studio.
-
-Go to Help → About Anypoint Studio to check the current version of your studio.
-
 \=\> Download and Install the Latest Version: 
 
 If you are using an older version, download the latest version of Anypoint Studio 7.21 from the MuleSoft website.
@@ -106,6 +102,7 @@ They can change the built-in JDK. To check from the Windows/Linux command line, 
 1\. Create a merge request with the DEVELOP branch. Validate the merge changes.
 
 ![image](https://github.com/user-attachments/assets/571f7b45-85f8-4b0a-b2d2-7cf6caa83fba)
+
 2\. Merge. This will merge the branch and trigger the pipeline.
 
 ![image](https://github.com/user-attachments/assets/bc2315f6-a4e8-49c4-9b34-8002b601ff53)
