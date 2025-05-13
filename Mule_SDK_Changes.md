@@ -4,52 +4,49 @@ Starting MuleSoft runtime version 4.9, MuleSoft has stopped supporting JDK 1.8 f
 
 **Step-1**: 
 
-Upgrade Anypoint Studio to Version 7.21
+## Upgrade Anypoint Studio to Version 7.21
 
-\=\> Check for Studio Version: 
+1\. Open Anypoint Studio.
 
-Open Anypoint Studio.
+2\. Go to Help → About Anypoint Studio to check the current version of your studio.
 
-Go to Help → About Anypoint Studio to check the current version of your studio.
+3\. Check for Studio Version 
 
-\=\> Check for Studio Version: 
-
-\=\> Download and Install the Latest Version: 
+4\. Download and Install the Latest Version 
 
 If you are using an older version, download the latest version of Anypoint Studio 7.21 from the MuleSoft website.
 
-Once downloaded, follow the installation instructions for your operating system.
+5\. Once downloaded, follow the installation instructions for your operating system.
 
-\=\> Verify Studio Version: 
+6\. Verify Studio Version: 
 
 After installation, go to Help → About Anypoint Studio to verify that you're using version 7.21
 
 **Step-2**:
 
-Configure Anypoint Studio to Use JDK 17
+1/. Configure Anypoint Studio to Use JDK 17
 
-Update Studio's JDK Setting: 
+2/. Update Studio's JDK Setting 
 
-In Anypoint Studio, go to Window → Preferences → Java → Installed JREs.
+3/. Go to Window → Preferences → Java → Installed JREs.
 
-Click Add → Standard VM → Next.
+4/. Click Add → Standard VM → Next.
 
-You can just browse to the location of your JDK 17 installation and select the JDK directory.
+5/. Browse to the location of your JDK 17 installation and select the JDK directory.
 
-Once added, select it as the default JRE for Studio.
+6/. Once added, select it as the default JRE for Studio.
 
-Ensure Java 17 is Set as the Default: 
+7\. Ensure Java 17 is Set as the Default: 
 
 ![image](https://github.com/user-attachments/assets/3d9e78ba-d87f-450e-91dc-388288c0a879)
 
-
-Make sure that JDK 17 is also selected as the active JDK in Preferences → Java → Compiler. Set the Java Compiler Compliance Level to 17\.
+8/. Make sure that JDK 17 is also selected as the active JDK in Preferences → Java → Compiler. Set the Java Compiler Compliance Level to 17\.
 
 ![image](https://github.com/user-attachments/assets/3eb929e5-703b-4dd8-9d33-2b35f4307702)
 
 **Step-3**:
 
-Identifying JDK 17 changes and Runtime 4.9
+## Identifying JDK 17 changes and Runtime 4.9
 
 Point the Studio Maven to Maven 3.8 on local.
 
