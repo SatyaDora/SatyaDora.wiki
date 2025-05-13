@@ -96,6 +96,7 @@ They can change the built-in JDK. To check from the Windows/Linux command line, 
 ![image](https://github.com/user-attachments/assets/ea1a2b51-9427-4c76-b0d4-e0a80f65576b)
 
 **Step-7**:
+
 1\. Create a merge request with the DEVELOP branch. Validate the merge changes.
 
 ![image](https://github.com/user-attachments/assets/571f7b45-85f8-4b0a-b2d2-7cf6caa83fba)
