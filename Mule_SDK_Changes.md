@@ -71,7 +71,7 @@ The built-in JDK can be changed if needed. To verify the currently configured JD
 
 2\. After the auto upgrade, open the POM.xml and check the runtime version and mule.maven.plugin.version. If they do not match the following screenshot, make changes manually.
 
-![image](https://github.com/user-attachments/assets/d070607c-ce82-46cf-9748-ee01b5faaf8b)
+![image](https://github.com/user-attachments/assets/441378a5-0f19-48ee-9212-8b163815c0f6)
 
 3\. Next, right click on the project and traverse to manage dependencies à manage modules. 
 
