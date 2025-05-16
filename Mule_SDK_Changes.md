@@ -86,7 +86,7 @@ The built-in JDK can be changed if needed. To verify the currently configured JD
 5\. Run the code on Studio  
 6\. Ensure the code startup happens **WITHOUT any errors**.
 
-![image](https://github.com/user-attachments/assets/bc1875a8-a5cc-43ed-83f8-4e5a7eae1ce4)
+![image](https://github.com/user-attachments/assets/f88c88d6-5548-477d-b043-c91e365a2fe9)
 
 7\. The code is ready to be checked in and deployed through the pipeline.  
 8\. Before checking in, please validate the changes, make sure no logic code is going to change
