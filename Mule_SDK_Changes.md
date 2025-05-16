@@ -113,9 +113,9 @@ The built-in JDK can be changed if needed. To verify the currently configured JD
 After saving and applying in the runtime manager while redeploying, we have to upgrade the security policy in Anypoint Manager as shown below:     
 Then it successfully deployed with version 4.9 in the cloud.
 
-**Note*: When working with Java 17 in MuleSoft, you may encounter issues with the lookup function, particularly if your project includes outdated or incompatible dependencies. These dependencies may not align with changes introduced in newer Java versions, causing the lookup function to fail at runtime.
+**Note**: When working with Java 17 in MuleSoft, you may encounter issues with the lookup function, particularly if your project includes outdated or incompatible dependencies. These dependencies may not align with changes introduced in newer Java versions, causing the lookup function to fail at runtime.
 
-Solution:
+**Solution**:
 Instead of relying on the lookup function, it's recommended to use Flow References (<flow-ref>) for invoking flows. Flow references are more stable and compatible across Java versions and provide better clarity and maintainability within your Mule applications.
 
 ![image](https://github.com/user-attachments/assets/791ad9f4-53e7-4507-b618-07562cdeb91e)
