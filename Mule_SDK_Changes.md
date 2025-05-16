@@ -38,11 +38,11 @@ After installation, go to Help → About Anypoint Studio to verify that you're u
 
 7\. Ensure Java 17 is Set as the Default: 
 
-![image](https://github.com/user-attachments/assets/3d9e78ba-d87f-450e-91dc-388288c0a879)
+![image](https://github.com/user-attachments/assets/dfb9a89d-d330-469a-b141-98fd4b68f05e)
 
 8\. Make sure that JDK 17 is also selected as the active JDK in Preferences → Java → Compiler. Set the Java Compiler Compliance Level to 17\.
 
-![image](https://github.com/user-attachments/assets/3eb929e5-703b-4dd8-9d33-2b35f4307702)
+![image](https://github.com/user-attachments/assets/6a8fd56b-e702-4c4b-b489-0b7e9ad3f4fe)
 
 **Step-3**:
 
